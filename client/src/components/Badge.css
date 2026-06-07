@@ -1,0 +1,18 @@
+.badge {
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.badge-priority-low { background: #1a3a2a; color: #4ade80; }
+.badge-priority-medium { background: #3a3010; color: #facc15; }
+.badge-priority-high { background: #3a1a10; color: #fb923c; }
+.badge-priority-critical { background: #3a1020; color: #f87171; }
+
+.badge-status-open { background: #1a2a3a; color: #60a5fa; }
+.badge-status-in_progress { background: #2a1a3a; color: #c084fc; }
+.badge-status-resolved { background: #1a3a2a; color: #4ade80; }
+.badge-status-closed { background: #1e2235; color: #8892a4; }
