@@ -22,17 +22,19 @@ A full-stack IT support ticketing system built with React, Node.js, Express, and
 
 ## Project Structure
 
+```
 helpdesk-app/
-├── client/          # React frontend
+├── client/                 # React frontend
 │   └── src/
-│       ├── api/     # Axios config
-│       ├── components/  # Layout, Badge
-│       └── pages/   # Dashboard, Tickets, TicketDetail, NewTicket, Users
-└── server/          # Express backend
-├── middleware/  # JWT auth
-├── routes/      # auth, tickets, users
-├── db.js        # MySQL connection pool
-└── index.js     # Entry point
+│       ├── api/            # Axios config
+│       ├── components/     # Layout, Badge
+│       └── pages/          # Dashboard, Tickets, TicketDetail, NewTicket, Users
+└── server/                 # Express backend
+    ├── middleware/         # JWT auth
+    ├── routes/             # auth, tickets, users
+    ├── db.js               # MySQL connection pool
+    └── index.js            # Entry point
+```
 
 ## Setup
 
